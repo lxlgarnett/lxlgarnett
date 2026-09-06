@@ -10,8 +10,9 @@ Welcome to my GitHub profile!
 ## GitHub Stats
 ![Xiaolei's GitHub stats](https://github-readme-stats.vercel.app/api?username=lxlgarnett&show_icons=true&theme=tokyonight)
 -->
-## Top Languages
+<!--## Top Languages
 ![Top Language](https://github-language-chart.lxlgarnett.com/lxlgarnett?format=png&theme=github_dark)
+-->
 
 ## Connect with me 
 - Twitter: [@kid_xiaolei](https://twitter.com/kid_xiaolei)
