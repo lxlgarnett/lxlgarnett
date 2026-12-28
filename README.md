@@ -1,10 +1,9 @@
-# Hi there, I'm Xiaolei Li 👋
-
-Welcome to my GitHub profile!
-
-## About me
-- 💼 I work as a software engineer at a sortware company.
-- ⚡ Fun fact: I'm a fan of protography and reading, but not goot at protography yet.
+<a href="https://lxlgarnett.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
+    <img alt="Xiaolei Li (lxlgarnett) - Software Engineer in Yokohama, Japan" src="./assets/light.svg" width="100%">
+  </picture>
+</a>
 
 <!--
 ## GitHub Stats
